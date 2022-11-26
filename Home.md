@@ -1,0 +1,13 @@
+Welcome to the Restart_OS wiki!
+
+1-How To Install
+2-???
+3-???
+4-???
+5-???
+
+1- How to install
+1.1 Donwload the .zip file
+1.2 Delete Readme.md and licence
+1.3 Drop the Reboot_OS.lua File At Your Opencoputers HDD
+ NOTE: Place At HDD That MineOS Are Instaled
