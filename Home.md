@@ -19,3 +19,14 @@ Welcome to the Restart_OS wiki!
 1.3 Drop the Reboot_OS.lua File At Your Opencoputers HDD
  
 NOTE: Place At HDD That MineOS Are Instaled
+
+1.4 For v1.0.0-beta
+
+Download The .LUA File
+
+1.4 Drop the Reboot_OS.lua File At Your Opencoputers HDD
+ 
+NOTE: Place At HDD That MineOS Are Instaled
+
+
+
