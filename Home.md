@@ -2,7 +2,7 @@ Welcome to the Restart_OS wiki!
 
 1-How To Install
 
-2-???
+2-How To Install MineOS
 
 3-???
 
