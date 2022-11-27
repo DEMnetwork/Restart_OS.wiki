@@ -6,7 +6,7 @@
 
 2-How To Install MineOS
 
-3-???
+3-About
 
 4-???
 
