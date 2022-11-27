@@ -1,4 +1,6 @@
-Welcome to the Restart_OS wiki!
+# Welcome to the Restart_OS wiki!
+
+# Index
 
 1-How To Install
 
@@ -10,7 +12,7 @@ Welcome to the Restart_OS wiki!
 
 5-???
 
-1- How to install
+# 1- How to install
 
 1.1 Donwload the .zip file
 
