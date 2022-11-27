@@ -24,9 +24,9 @@ NOTE: Place At HDD That MineOS Are Instaled
 
 For Beta Versions 
 
-1.5 Download The .LUA File
+1.4 Download The .LUA File
 
-1.6 Drop the Reboot_OS.lua File At Your Opencoputers HDD
+1.5 Drop the Reboot_OS.lua File At Your Opencoputers HDD
  
 NOTE: Place At HDD That MineOS Are Instaled
 
