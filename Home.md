@@ -20,7 +20,7 @@ Welcome to the Restart_OS wiki!
  
 NOTE: Place At HDD That MineOS Are Instaled
 
-1.4 For v1.0.0-beta
+For Beta Versions 
 
 1.5 Download The .LUA File
 
