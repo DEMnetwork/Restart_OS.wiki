@@ -1,4 +1,4 @@
-2-How To Install MineOS
+# 2-How To Install MineOS
 
 2.1 Go to https://github.com/IgorTimofeev/MineOS 
 
