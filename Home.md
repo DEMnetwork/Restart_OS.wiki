@@ -16,6 +16,7 @@
 
 1.1 Donwload the .zip file
 
+
 1.2 Delete Readme.md and licence
 
 1.3 Drop the Reboot_OS.lua File At Your Opencoputers HDD
@@ -30,5 +31,6 @@ For Beta Versions
  
 NOTE: Place At HDD That MineOS Are Instaled
 
+[Next](https://github.com/DEMnetwork/Restart_OS/wiki/Page-2)
 
 
