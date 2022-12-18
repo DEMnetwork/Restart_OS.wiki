@@ -1,1 +1,0 @@
-Sript Wiki At page 3
